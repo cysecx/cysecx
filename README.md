@@ -1,6 +1,6 @@
 # <a href="https://www.linkedin.com/in/christofer-washington/">Christofer Washington</a> | IT & Cybersecurity Portfolio 🔐
 
-I am a 2026 Alum of Western Governors University, an IT practitioner, and an avid homelab builder dedicated to securing systems, strengthening infrastructure, and driving resilient operations. I thrive on tackling complex challenges hands-on—from vulnerability management to active threat detection.
+I am a 2026 Alum of Western Governors University, an IT practitioner, and an avid homelab builder dedicated to securing systems, strengthening infrastructure, and driving resilient operations. I thrive on tackling complex challenges hands-on, from vulnerability management to active threat detection.
 
 Feel free to explore my projects below to see how I apply practical security concepts and continuously enhance security operations!
 
@@ -47,6 +47,7 @@ Feel free to explore my projects below to see how I apply practical security con
 
 ## 📛 Certifications
 
+![CompTIA PenTest+](https://img.shields.io/badge/CompTIA-PenTest%2B-EA1F24?logo=comptia&logoColor=white)
 ![CompTIA CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-EA1F24?logo=comptia&logoColor=white)
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-EA1F24?logo=comptia&logoColor=white)
 ![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-EA1F24?logo=comptia&logoColor=white)
@@ -65,4 +66,4 @@ Feel free to explore my projects below to see how I apply practical security con
 
 ---
 
-> *"Cybersecurity isn’t only about defense—it’s about ensuring technology remains secure, reliable, and empowering."*
+> *"Cybersecurity isn’t only about defense, it’s about ensuring technology remains secure, reliable, and empowering."*
