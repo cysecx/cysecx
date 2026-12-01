@@ -8,7 +8,7 @@ Feel free to explore my projects below to see how I apply practical security con
 
 ## 👨‍💻 About Me
 
-* 🎓 **Education:** Cybersecurity student at Western Governors University (WGU)
+* 🎓 **Education:** 2026 Alum of  Western Governors University (WGU)
 * 🛡️ **Core Experience:** IT Support, System Administration, and Security Operations
 * 🧰 **Homelab Infrastructure:** Active environment built on Proxmox VE, UniFi networking, isolated subnets, and self-hosted security services
 * 🐍 **Automation & Tooling:** Developing custom Python and Bash utilities for system hardening, log parsing, and network reconnaissance
