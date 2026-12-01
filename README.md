@@ -1,6 +1,6 @@
 # <a href="https://www.linkedin.com/in/christofer-washington/">Christofer Washington</a> | IT & Cybersecurity Portfolio 🔐
 
-I am a Cybersecurity student at WGU, an IT practitioner, and an avid homelab builder dedicated to securing systems, strengthening infrastructure, and driving resilient operations. I thrive on tackling complex challenges hands-on—from vulnerability management to active threat detection.
+I am a 2026 Alum of Western Governors University, an IT practitioner, and an avid homelab builder dedicated to securing systems, strengthening infrastructure, and driving resilient operations. I thrive on tackling complex challenges hands-on—from vulnerability management to active threat detection.
 
 Feel free to explore my projects below to see how I apply practical security concepts and continuously enhance security operations!
 
